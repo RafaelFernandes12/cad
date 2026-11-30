@@ -1,0 +1,52 @@
+# Executáveis e binários compilados (Windows e Linux)
+*.exe
+*.out
+*.app
+seq/tsp_seq
+mpi_omp/tsp_mpi_omp
+omp_gpu/tsp_omp_gpu
+cuda/tsp_cuda
+
+# Arquivos objeto e bibliotecas compiladas
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.lib
+*.dylib
+
+# Arquivos temporários de compilação / CUDA / OpenMP
+*.i
+*.s
+*.ii
+*.bc
+*.ptx
+*.cubin
+*.fatbin
+
+# Logs de execução SLURM (NPAD) e profiling
+slurm-*.out
+slurm-*.err
+*.qdrep
+*.nsys-rep
+*.ncu-rep
+gmon.out
+
+# Arquivos de ambiente / Python (scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
