@@ -104,10 +104,10 @@ Cada configuração deve ser executada várias vezes, e os resultados consolidad
 
 ## Status
 
-- [ ] Estrutura do projeto
-- [ ] Leitor de instâncias TSPLIB
-- [ ] Cálculo de distâncias e operadores do GA
-- [ ] Versão sequencial
+- [X] Estrutura do projeto
+- [X] Leitor de instâncias TSPLIB
+- [X] Cálculo de distâncias e operadores do GA
+- [X] Versão sequencial
 - [ ] Versão MPI + OpenMP
 - [ ] Versão OpenMP em GPU
 - [ ] Versão CUDA
