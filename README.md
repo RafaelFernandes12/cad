@@ -85,8 +85,11 @@ make -C omp_gpu
 OMP_TARGET_OFFLOAD=MANDATORY ./omp_gpu/tsp_omp_gpu data/berlin52.tsp [pop_size] [generations] [seed]
 
 # CUDA
+# Sem CUDA Toolkit no host, compile no container oficial (o binário roda no host):
+#   podman run --rm --security-opt label=disable -v "$PWD":/src -w /src \
+#     docker.io/nvidia/cuda:13.0.1-devel-ubuntu24.04 make -C cuda
 make -C cuda
-./cuda/tsp_cuda data/berlin52.tsp
+./cuda/tsp_cuda data/berlin52.tsp [pop_size] [generations] [seed]
 ```
 
 ## Experimentos
