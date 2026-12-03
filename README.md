@@ -61,7 +61,7 @@ cad/
 - Compilador C/C++ (gcc/g++)
 - MPI (OpenMPI ou MPICH)
 - OpenMP (incluso no gcc)
-- Para as versões em GPU: GPU NVIDIA, CUDA Toolkit e compilador com suporte a offload OpenMP (por exemplo `nvc++`)
+- Para as versões em GPU: GPU NVIDIA, CUDA Toolkit e compilador com suporte a offload OpenMP (por exemplo `gcc` com `gcc-offload-nvptx`, ou `nvc`)
 
 ## Compilação e execução
 
@@ -70,15 +70,19 @@ cad/
 ```bash
 # Sequencial
 make -C seq
-./seq/tsp_seq data/berlin52.tsp
+./seq/main data/berlin52.tsp [pop_size] [generations] [seed]
 
 # MPI + OpenMP (4 processos, 4 threads por processo)
+# pop_total é dividida entre as ilhas; migração em anel a cada
+# migration_interval gerações (padrão 50), trocando num_migrants (padrão 2)
 make -C mpi_omp
-OMP_NUM_THREADS=4 mpirun -np 4 ./mpi_omp/tsp_mpi_omp data/berlin52.tsp
+OMP_NUM_THREADS=4 mpirun --bind-to none -np 4 ./mpi_omp/tsp_mpi_omp \
+    data/berlin52.tsp [pop_total] [generations] [seed] [migration_interval] [num_migrants]
 
 # OpenMP em GPU
+# OMP_TARGET_OFFLOAD=MANDATORY faz falhar em vez de cair na CPU se não houver GPU
 make -C omp_gpu
-./omp_gpu/tsp_omp_gpu data/berlin52.tsp
+OMP_TARGET_OFFLOAD=MANDATORY ./omp_gpu/tsp_omp_gpu data/berlin52.tsp [pop_size] [generations] [seed]
 
 # CUDA
 make -C cuda
