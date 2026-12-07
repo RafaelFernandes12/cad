@@ -1,0 +1,485 @@
+exp=seq,version=seq,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,best_cost=8111,time_sec=0.136873
+exp=seq,version=seq,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,best_cost=8363,time_sec=0.137062
+exp=seq,version=seq,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,best_cost=7934,time_sec=0.136170
+exp=seq,version=seq,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,best_cost=8424,time_sec=0.137099
+exp=seq,version=seq,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,best_cost=7839,time_sec=0.136797
+exp=seq,version=seq,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,best_cost=2160707,time_sec=2.298957
+exp=seq,version=seq,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,best_cost=2179946,time_sec=2.316734
+exp=seq,version=seq,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,best_cost=2227668,time_sec=2.302720
+exp=seq,version=seq,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,best_cost=2167107,time_sec=2.305044
+exp=seq,version=seq,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,best_cost=2206382,time_sec=2.276166
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=8111,time_sec=0.136763,comm_sec=0.000002
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=8363,time_sec=0.137512,comm_sec=0.000002
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=7934,time_sec=0.136499,comm_sec=0.000002
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=8424,time_sec=0.137265,comm_sec=0.000002
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=7839,time_sec=0.136875,comm_sec=0.000002
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=8111,time_sec=0.097052,comm_sec=0.000002
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=8363,time_sec=0.097911,comm_sec=0.000008
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=7934,time_sec=0.098633,comm_sec=0.000007
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=8424,time_sec=0.097716,comm_sec=0.000002
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=7839,time_sec=0.097899,comm_sec=0.000009
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=8111,time_sec=0.102725,comm_sec=0.000003
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=8363,time_sec=0.100727,comm_sec=0.000003
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=7934,time_sec=0.103113,comm_sec=0.000008
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=8424,time_sec=0.103101,comm_sec=0.000002
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=7839,time_sec=0.103434,comm_sec=0.000008
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=8449,time_sec=0.069134,comm_sec=0.000837
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=7810,time_sec=0.069163,comm_sec=0.000835
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=7857,time_sec=0.069392,comm_sec=0.000759
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=7815,time_sec=0.069557,comm_sec=0.000993
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=7925,time_sec=0.069334,comm_sec=0.001124
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=8449,time_sec=0.093955,comm_sec=0.036705
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=7810,time_sec=0.091613,comm_sec=0.036742
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=7857,time_sec=0.093869,comm_sec=0.040603
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=7815,time_sec=0.091688,comm_sec=0.035530
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=7925,time_sec=0.091977,comm_sec=0.036666
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=8449,time_sec=0.061127,comm_sec=0.002439
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=7810,time_sec=0.073750,comm_sec=0.005324
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=7857,time_sec=0.049320,comm_sec=0.000661
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=7815,time_sec=0.063122,comm_sec=0.004675
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=7925,time_sec=0.062363,comm_sec=0.003036
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=7741,time_sec=0.034662,comm_sec=0.000711
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=8007,time_sec=0.053415,comm_sec=0.017998
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=8096,time_sec=0.034989,comm_sec=0.000779
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=7542,time_sec=0.034754,comm_sec=0.000887
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=7936,time_sec=0.034743,comm_sec=0.000638
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=7741,time_sec=0.063347,comm_sec=0.018087
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=8007,time_sec=0.085118,comm_sec=0.030009
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=8096,time_sec=0.055617,comm_sec=0.012096
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=7542,time_sec=0.054170,comm_sec=0.009547
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=7936,time_sec=0.062387,comm_sec=0.018864
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=7741,time_sec=0.044873,comm_sec=0.001789
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=8007,time_sec=0.044999,comm_sec=0.007129
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=8096,time_sec=0.037563,comm_sec=0.001886
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=7542,time_sec=0.067755,comm_sec=0.030267
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=7936,time_sec=0.039645,comm_sec=0.010592
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=7775,time_sec=0.026911,comm_sec=0.009739
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=7715,time_sec=0.017538,comm_sec=0.000468
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=8021,time_sec=0.017788,comm_sec=0.000605
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=7604,time_sec=0.017799,comm_sec=0.000595
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=7915,time_sec=0.026960,comm_sec=0.009839
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=7775,time_sec=0.036500,comm_sec=0.009054
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=7715,time_sec=0.042808,comm_sec=0.016125
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=8021,time_sec=0.063730,comm_sec=0.046515
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=7604,time_sec=0.036630,comm_sec=0.008235
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=7915,time_sec=0.049275,comm_sec=0.032602
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7775,time_sec=0.050832,comm_sec=0.036206
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7715,time_sec=0.040956,comm_sec=0.013958
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=8021,time_sec=0.051398,comm_sec=0.017413
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7604,time_sec=0.039205,comm_sec=0.012464
+exp=mpi_strong,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7915,time_sec=0.046226,comm_sec=0.012334
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=2160707,time_sec=2.307054,comm_sec=0.000043
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=2179946,time_sec=2.314870,comm_sec=0.000039
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=2227668,time_sec=2.307191,comm_sec=0.000021
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=2167107,time_sec=2.410957,comm_sec=0.000149
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=2206382,time_sec=2.274585,comm_sec=0.000036
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=2160707,time_sec=1.416320,comm_sec=0.000014
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=2179946,time_sec=1.343276,comm_sec=0.000016
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=2227668,time_sec=1.365995,comm_sec=0.000013
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=2167107,time_sec=1.330536,comm_sec=0.000018
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=2206382,time_sec=1.317664,comm_sec=0.000026
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=2160707,time_sec=0.971638,comm_sec=0.000012
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=2179946,time_sec=0.971099,comm_sec=0.000012
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=2227668,time_sec=0.977140,comm_sec=0.000013
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=2167107,time_sec=0.959461,comm_sec=0.000013
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=2206382,time_sec=1.001191,comm_sec=0.000015
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=2087463,time_sec=1.168060,comm_sec=0.054861
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=2121774,time_sec=1.178152,comm_sec=0.059655
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=2127543,time_sec=1.126633,comm_sec=0.009671
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=2169164,time_sec=1.177588,comm_sec=0.054059
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=2150956,time_sec=1.167032,comm_sec=0.058503
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=2087463,time_sec=0.719064,comm_sec=0.054578
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=2121774,time_sec=0.888842,comm_sec=0.223534
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=2127543,time_sec=0.898291,comm_sec=0.207202
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=2169164,time_sec=0.901049,comm_sec=0.194368
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=2150956,time_sec=0.894336,comm_sec=0.153793
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=2087463,time_sec=0.437242,comm_sec=0.004830
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=2121774,time_sec=0.442690,comm_sec=0.007898
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=2127543,time_sec=0.440052,comm_sec=0.006137
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=2169164,time_sec=0.445175,comm_sec=0.012172
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=2150956,time_sec=0.443380,comm_sec=0.016141
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=2232639,time_sec=0.571531,comm_sec=0.027128
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=2176892,time_sec=0.554818,comm_sec=0.011335
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=2234821,time_sec=0.554504,comm_sec=0.008941
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=2185320,time_sec=0.553478,comm_sec=0.009294
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=2208895,time_sec=0.569775,comm_sec=0.020813
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=2232639,time_sec=0.406619,comm_sec=0.004569
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=2176892,time_sec=0.408174,comm_sec=0.009862
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=2234821,time_sec=0.440491,comm_sec=0.046867
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=2185320,time_sec=0.422653,comm_sec=0.022781
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=2208895,time_sec=0.524380,comm_sec=0.126034
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=2232639,time_sec=0.236696,comm_sec=0.018669
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=2176892,time_sec=0.235997,comm_sec=0.049606
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=2234821,time_sec=0.287077,comm_sec=0.055899
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=2185320,time_sec=0.271437,comm_sec=0.035819
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=2208895,time_sec=0.319306,comm_sec=0.085742
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=2395183,time_sec=0.283730,comm_sec=0.014533
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=2380309,time_sec=0.284991,comm_sec=0.014856
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=2408513,time_sec=0.276319,comm_sec=0.007291
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=2377353,time_sec=0.285766,comm_sec=0.016398
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=2420606,time_sec=0.282261,comm_sec=0.014513
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=2395183,time_sec=0.215110,comm_sec=0.013512
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=2380309,time_sec=0.212738,comm_sec=0.048955
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=2408513,time_sec=0.250121,comm_sec=0.049257
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=2377353,time_sec=0.212679,comm_sec=0.008783
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=2420606,time_sec=0.238979,comm_sec=0.078992
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2395183,time_sec=0.175439,comm_sec=0.030922
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2380309,time_sec=0.188430,comm_sec=0.055798
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2408513,time_sec=0.143450,comm_sec=0.014355
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2377353,time_sec=0.178005,comm_sec=0.075499
+exp=mpi_strong,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2420606,time_sec=0.152560,comm_sec=0.032580
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=128,gens=1000,seed=1,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=8064,time_sec=0.034207,comm_sec=0.000002
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=128,gens=1000,seed=2,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=8231,time_sec=0.033968,comm_sec=0.000002
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=128,gens=1000,seed=3,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=8474,time_sec=0.033785,comm_sec=0.000009
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=128,gens=1000,seed=4,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=7918,time_sec=0.034083,comm_sec=0.000002
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=128,gens=1000,seed=5,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=8294,time_sec=0.034129,comm_sec=0.000002
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=256,gens=1000,seed=1,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=8175,time_sec=0.034356,comm_sec=0.000340
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=256,gens=1000,seed=2,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=8036,time_sec=0.034423,comm_sec=0.000404
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=256,gens=1000,seed=3,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=8130,time_sec=0.034746,comm_sec=0.000528
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=256,gens=1000,seed=4,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=7848,time_sec=0.034519,comm_sec=0.000453
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=256,gens=1000,seed=5,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=7929,time_sec=0.034870,comm_sec=0.000539
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=7741,time_sec=0.034582,comm_sec=0.000625
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=8007,time_sec=0.034757,comm_sec=0.000635
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=8096,time_sec=0.034976,comm_sec=0.000704
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=7542,time_sec=0.034767,comm_sec=0.000861
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=7936,time_sec=0.034757,comm_sec=0.000665
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=1024,gens=1000,seed=1,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=7741,time_sec=0.035071,comm_sec=0.001127
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=1024,gens=1000,seed=2,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=7798,time_sec=0.035456,comm_sec=0.001228
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=1024,gens=1000,seed=3,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=8029,time_sec=0.035591,comm_sec=0.001129
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=1024,gens=1000,seed=4,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=7700,time_sec=0.035014,comm_sec=0.001157
+exp=mpi_weak,version=mpi_omp,instance=berlin52,cities=52,pop=1024,gens=1000,seed=5,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=7542,time_sec=0.035107,comm_sec=0.001006
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=128,gens=1000,seed=1,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=2297181,time_sec=0.547647,comm_sec=0.000017
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=128,gens=1000,seed=2,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=2257805,time_sec=0.542131,comm_sec=0.000003
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=128,gens=1000,seed=3,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=2336671,time_sec=0.545280,comm_sec=0.000003
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=128,gens=1000,seed=4,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=2253105,time_sec=0.545413,comm_sec=0.000016
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=128,gens=1000,seed=5,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=2236671,time_sec=0.543238,comm_sec=0.000016
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=256,gens=1000,seed=1,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=2242090,time_sec=0.547407,comm_sec=0.004414
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=256,gens=1000,seed=2,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=2213597,time_sec=0.569823,comm_sec=0.020287
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=256,gens=1000,seed=3,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=2190757,time_sec=0.572364,comm_sec=0.027827
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=256,gens=1000,seed=4,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=2170149,time_sec=0.549859,comm_sec=0.003648
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=256,gens=1000,seed=5,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=2222546,time_sec=0.546699,comm_sec=0.005226
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=2232639,time_sec=0.551819,comm_sec=0.013749
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=2176892,time_sec=0.572432,comm_sec=0.026104
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=2234821,time_sec=0.571651,comm_sec=0.026686
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=2185320,time_sec=0.576335,comm_sec=0.029287
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=2208895,time_sec=0.572624,comm_sec=0.023350
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=1,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=2183835,time_sec=0.575286,comm_sec=0.025198
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=2,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=2217193,time_sec=0.577483,comm_sec=0.032797
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=3,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=2187927,time_sec=0.579539,comm_sec=0.025675
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=4,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=2189036,time_sec=0.579352,comm_sec=0.033989
+exp=mpi_weak,version=mpi_omp,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=5,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=2195046,time_sec=0.575802,comm_sec=0.042546
+exp=gpu,version=omp_gpu,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,device=gpu,best_cost=8111,time_sec=0.175307,kernel_sec=0.016780,transfer_sec=0.048212,cpu_sec=0.110315
+exp=gpu,version=cuda,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=8111,time_sec=0.017125,kernel_sec=0.016911,transfer_sec=0.000102
+exp=gpu,version=omp_gpu,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,device=gpu,best_cost=8363,time_sec=0.174507,kernel_sec=0.015964,transfer_sec=0.047908,cpu_sec=0.110635
+exp=gpu,version=cuda,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=8363,time_sec=0.015793,kernel_sec=0.015585,transfer_sec=0.000098
+exp=gpu,version=omp_gpu,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,device=gpu,best_cost=7934,time_sec=0.173759,kernel_sec=0.015734,transfer_sec=0.047910,cpu_sec=0.110115
+exp=gpu,version=cuda,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=7934,time_sec=0.015952,kernel_sec=0.015727,transfer_sec=0.000118
+exp=gpu,version=omp_gpu,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,device=gpu,best_cost=8424,time_sec=0.174868,kernel_sec=0.016328,transfer_sec=0.047637,cpu_sec=0.110903
+exp=gpu,version=cuda,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,device=NVIDIA A100-SXM4-80GB,best_cost=8424,time_sec=0.016030,kernel_sec=0.015810,transfer_sec=0.000111
+exp=gpu,version=omp_gpu,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,device=gpu,best_cost=7839,time_sec=0.174340,kernel_sec=0.016454,transfer_sec=0.047261,cpu_sec=0.110625
+exp=gpu,version=cuda,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,device=NVIDIA A100-SXM4-80GB,best_cost=7839,time_sec=0.016771,kernel_sec=0.016553,transfer_sec=0.000105
+exp=gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,device=gpu,best_cost=2160707,time_sec=2.344988,kernel_sec=0.134269,transfer_sec=0.474831,cpu_sec=1.735888
+exp=gpu,version=cuda,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=2160707,time_sec=0.051593,kernel_sec=0.048044,transfer_sec=0.001484
+exp=gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,device=gpu,best_cost=2179946,time_sec=2.356885,kernel_sec=0.135162,transfer_sec=0.476604,cpu_sec=1.745119
+exp=gpu,version=cuda,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=2179946,time_sec=0.051348,kernel_sec=0.047837,transfer_sec=0.001463
+exp=gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,device=gpu,best_cost=2227668,time_sec=2.351117,kernel_sec=0.135022,transfer_sec=0.476700,cpu_sec=1.739396
+exp=gpu,version=cuda,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=2227668,time_sec=0.051369,kernel_sec=0.047881,transfer_sec=0.001417
+exp=gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,device=gpu,best_cost=2167107,time_sec=2.349645,kernel_sec=0.134725,transfer_sec=0.475975,cpu_sec=1.738945
+exp=gpu,version=cuda,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,device=NVIDIA A100-SXM4-80GB,best_cost=2167107,time_sec=0.051358,kernel_sec=0.047817,transfer_sec=0.001481
+exp=gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,device=gpu,best_cost=2206382,time_sec=2.323505,kernel_sec=0.132152,transfer_sec=0.476562,cpu_sec=1.714791
+exp=gpu,version=cuda,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,device=NVIDIA A100-SXM4-80GB,best_cost=2206382,time_sec=0.048777,kernel_sec=0.045297,transfer_sec=0.001431
+exp=seq_gpunode,version=seq_gpunode,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,best_cost=8111,time_sec=0.137163
+exp=seq_gpunode,version=seq_gpunode,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,best_cost=8363,time_sec=0.137520
+exp=seq_gpunode,version=seq_gpunode,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,best_cost=7934,time_sec=0.136702
+exp=seq_gpunode,version=seq_gpunode,instance=berlin52,cities=52,pop=512,gens=1000,seed=4,best_cost=8424,time_sec=0.137492
+exp=seq_gpunode,version=seq_gpunode,instance=berlin52,cities=52,pop=512,gens=1000,seed=5,best_cost=7839,time_sec=0.137241
+exp=seq_gpunode,version=seq_gpunode,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,best_cost=2160707,time_sec=2.301611
+exp=seq_gpunode,version=seq_gpunode,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,best_cost=2179946,time_sec=2.310842
+exp=seq_gpunode,version=seq_gpunode,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,best_cost=2227668,time_sec=2.299765
+exp=seq_gpunode,version=seq_gpunode,instance=pr1002,cities=1002,pop=512,gens=1000,seed=4,best_cost=2167107,time_sec=2.305244
+exp=seq_gpunode,version=seq_gpunode,instance=pr1002,cities=1002,pop=512,gens=1000,seed=5,best_cost=2206382,time_sec=2.276781
+exp=seq_gpunode,version=seq_gpunode,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,best_cost=25072238,time_sec=14.604723
+exp=seq_gpunode,version=seq_gpunode,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,best_cost=24852871,time_sec=14.507326
+exp=seq_gpunode,version=seq_gpunode,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,best_cost=25052794,time_sec=14.555232
+exp=gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,device=gpu,best_cost=25072238,time_sec=13.353023,kernel_sec=1.078232,transfer_sec=2.497204,cpu_sec=9.777587
+exp=gpu,version=cuda,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=25072238,time_sec=0.361098,kernel_sec=0.313197,transfer_sec=0.039146
+exp=gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,device=gpu,best_cost=24852871,time_sec=13.276825,kernel_sec=1.064690,transfer_sec=2.498669,cpu_sec=9.713466
+exp=gpu,version=cuda,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=24852871,time_sec=0.331188,kernel_sec=0.304748,transfer_sec=0.017701
+exp=gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,device=gpu,best_cost=25052794,time_sec=13.295034,kernel_sec=1.065647,transfer_sec=2.500927,cpu_sec=9.728459
+exp=gpu,version=cuda,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=25052794,time_sec=0.360804,kernel_sec=0.312800,transfer_sec=0.039250
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=128,gens=1000,seed=1,best_cost=8064,time_sec=0.033783
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=128,gens=1000,seed=1,device=gpu,best_cost=8064,time_sec=0.067073,kernel_sec=0.015111,transfer_sec=0.024723,cpu_sec=0.027239
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=128,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=8064,time_sec=0.014811,kernel_sec=0.014693,transfer_sec=0.000083
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=128,gens=1000,seed=2,best_cost=8231,time_sec=0.033697
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=128,gens=1000,seed=2,device=gpu,best_cost=8231,time_sec=0.066922,kernel_sec=0.015060,transfer_sec=0.024626,cpu_sec=0.027236
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=128,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=8231,time_sec=0.015642,kernel_sec=0.015517,transfer_sec=0.000087
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=128,gens=1000,seed=3,best_cost=8474,time_sec=0.033475
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=128,gens=1000,seed=3,device=gpu,best_cost=8474,time_sec=0.067717,kernel_sec=0.015709,transfer_sec=0.025075,cpu_sec=0.026933
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=128,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=8474,time_sec=0.015883,kernel_sec=0.015775,transfer_sec=0.000073
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=256,gens=1000,seed=1,best_cost=8144,time_sec=0.068119
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=256,gens=1000,seed=1,device=gpu,best_cost=8144,time_sec=0.103036,kernel_sec=0.015989,transfer_sec=0.032162,cpu_sec=0.054886
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=256,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=8144,time_sec=0.016644,kernel_sec=0.016493,transfer_sec=0.000091
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=256,gens=1000,seed=2,best_cost=7972,time_sec=0.067572
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=256,gens=1000,seed=2,device=gpu,best_cost=7972,time_sec=0.102760,kernel_sec=0.016060,transfer_sec=0.031818,cpu_sec=0.054882
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=256,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=7972,time_sec=0.015098,kernel_sec=0.014948,transfer_sec=0.000087
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=256,gens=1000,seed=3,best_cost=8066,time_sec=0.068351
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=256,gens=1000,seed=3,device=gpu,best_cost=8066,time_sec=0.101734,kernel_sec=0.015449,transfer_sec=0.031431,cpu_sec=0.054855
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=256,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=8066,time_sec=0.016695,kernel_sec=0.016539,transfer_sec=0.000091
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,best_cost=8111,time_sec=0.137072
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,device=gpu,best_cost=8111,time_sec=0.174119,kernel_sec=0.015937,transfer_sec=0.048072,cpu_sec=0.110110
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=8111,time_sec=0.016761,kernel_sec=0.016545,transfer_sec=0.000101
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,best_cost=8363,time_sec=0.137486
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,device=gpu,best_cost=8363,time_sec=0.173793,kernel_sec=0.016056,transfer_sec=0.047237,cpu_sec=0.110499
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=8363,time_sec=0.017826,kernel_sec=0.017617,transfer_sec=0.000099
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,best_cost=7934,time_sec=0.136592
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,device=gpu,best_cost=7934,time_sec=0.172016,kernel_sec=0.016919,transfer_sec=0.044764,cpu_sec=0.110333
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=7934,time_sec=0.016794,kernel_sec=0.016572,transfer_sec=0.000103
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=1024,gens=1000,seed=1,best_cost=8461,time_sec=0.276445
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=1024,gens=1000,seed=1,device=gpu,best_cost=8461,time_sec=0.316616,kernel_sec=0.016953,transfer_sec=0.076238,cpu_sec=0.223425
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=1024,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=8461,time_sec=0.018489,kernel_sec=0.018147,transfer_sec=0.000125
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=1024,gens=1000,seed=2,best_cost=8202,time_sec=0.278115
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=1024,gens=1000,seed=2,device=gpu,best_cost=8202,time_sec=0.319115,kernel_sec=0.017706,transfer_sec=0.076865,cpu_sec=0.224545
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=1024,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=8202,time_sec=0.018745,kernel_sec=0.018395,transfer_sec=0.000132
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=1024,gens=1000,seed=3,best_cost=8044,time_sec=0.282259
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=1024,gens=1000,seed=3,device=gpu,best_cost=8044,time_sec=0.319279,kernel_sec=0.017441,transfer_sec=0.075028,cpu_sec=0.226809
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=1024,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=8044,time_sec=0.018426,kernel_sec=0.018081,transfer_sec=0.000125
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=2048,gens=1000,seed=1,best_cost=7940,time_sec=0.572899
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=2048,gens=1000,seed=1,device=gpu,best_cost=7940,time_sec=0.601438,kernel_sec=0.017678,transfer_sec=0.129744,cpu_sec=0.454016
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=2048,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=7940,time_sec=0.020402,kernel_sec=0.019824,transfer_sec=0.000178
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=2048,gens=1000,seed=2,best_cost=8288,time_sec=0.558940
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=2048,gens=1000,seed=2,device=gpu,best_cost=8288,time_sec=0.599847,kernel_sec=0.018122,transfer_sec=0.128652,cpu_sec=0.453072
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=2048,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=8288,time_sec=0.019048,kernel_sec=0.018460,transfer_sec=0.000184
+exp=popsize_gpu,version=seq_gpunode,instance=berlin52,cities=52,pop=2048,gens=1000,seed=3,best_cost=7543,time_sec=0.566868
+exp=popsize_gpu,version=omp_gpu,instance=berlin52,cities=52,pop=2048,gens=1000,seed=3,device=gpu,best_cost=7543,time_sec=0.601649,kernel_sec=0.017271,transfer_sec=0.128620,cpu_sec=0.455758
+exp=popsize_gpu,version=cuda,instance=berlin52,cities=52,pop=2048,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=7543,time_sec=0.020651,kernel_sec=0.020078,transfer_sec=0.000177
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=128,gens=1000,seed=1,best_cost=2297181,time_sec=0.541229
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=128,gens=1000,seed=1,device=gpu,best_cost=2297181,time_sec=0.683682,kernel_sec=0.127742,transfer_sec=0.147619,cpu_sec=0.408321
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=128,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=2297181,time_sec=0.045429,kernel_sec=0.043809,transfer_sec=0.001075
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=128,gens=1000,seed=2,best_cost=2257805,time_sec=0.538771
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=128,gens=1000,seed=2,device=gpu,best_cost=2257805,time_sec=0.676415,kernel_sec=0.123026,transfer_sec=0.147525,cpu_sec=0.405864
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=128,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=2257805,time_sec=0.047047,kernel_sec=0.045368,transfer_sec=0.001138
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=128,gens=1000,seed=3,best_cost=2336671,time_sec=0.539811
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=128,gens=1000,seed=3,device=gpu,best_cost=2336671,time_sec=0.681451,kernel_sec=0.127298,transfer_sec=0.148162,cpu_sec=0.405991
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=128,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=2336671,time_sec=0.046652,kernel_sec=0.044977,transfer_sec=0.001149
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=256,gens=1000,seed=1,best_cost=2142718,time_sec=1.104630
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=256,gens=1000,seed=1,device=gpu,best_cost=2142718,time_sec=1.237481,kernel_sec=0.129153,transfer_sec=0.274131,cpu_sec=0.834197
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=256,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=2142718,time_sec=0.048458,kernel_sec=0.046116,transfer_sec=0.001304
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=256,gens=1000,seed=2,best_cost=2206599,time_sec=1.108052
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=256,gens=1000,seed=2,device=gpu,best_cost=2206599,time_sec=1.237228,kernel_sec=0.131454,transfer_sec=0.270241,cpu_sec=0.835534
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=256,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=2206599,time_sec=0.046427,kernel_sec=0.044003,transfer_sec=0.001360
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=256,gens=1000,seed=3,best_cost=2185690,time_sec=1.108650
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=256,gens=1000,seed=3,device=gpu,best_cost=2185690,time_sec=1.235150,kernel_sec=0.130663,transfer_sec=0.269364,cpu_sec=0.835122
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=256,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=2185690,time_sec=0.048820,kernel_sec=0.046517,transfer_sec=0.001259
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,best_cost=2160707,time_sec=2.299125
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,device=gpu,best_cost=2160707,time_sec=2.343701,kernel_sec=0.134442,transfer_sec=0.475276,cpu_sec=1.733984
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=2160707,time_sec=0.051380,kernel_sec=0.047801,transfer_sec=0.001518
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,best_cost=2179946,time_sec=2.309355
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,device=gpu,best_cost=2179946,time_sec=2.353999,kernel_sec=0.135077,transfer_sec=0.475620,cpu_sec=1.743302
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=2179946,time_sec=0.051376,kernel_sec=0.047858,transfer_sec=0.001462
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,best_cost=2227668,time_sec=2.297372
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,device=gpu,best_cost=2227668,time_sec=2.344769,kernel_sec=0.134818,transfer_sec=0.474911,cpu_sec=1.735039
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=2227668,time_sec=0.051769,kernel_sec=0.048182,transfer_sec=0.001518
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=1,best_cost=2259973,time_sec=4.678958
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=1,device=gpu,best_cost=2259973,time_sec=4.554920,kernel_sec=0.138417,transfer_sec=0.884778,cpu_sec=3.531726
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=2259973,time_sec=0.056687,kernel_sec=0.051353,transfer_sec=0.001853
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=2,best_cost=2146510,time_sec=4.745674
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=2,device=gpu,best_cost=2146510,time_sec=4.608472,kernel_sec=0.138509,transfer_sec=0.887346,cpu_sec=3.582617
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=2146510,time_sec=0.060717,kernel_sec=0.055327,transfer_sec=0.001903
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=3,best_cost=2218315,time_sec=4.724468
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=3,device=gpu,best_cost=2218315,time_sec=4.573378,kernel_sec=0.139184,transfer_sec=0.874361,cpu_sec=3.559832
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=2218315,time_sec=0.061313,kernel_sec=0.055917,transfer_sec=0.001912
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=1,best_cost=2293426,time_sec=9.978965
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=1,device=gpu,best_cost=2293426,time_sec=9.387216,kernel_sec=0.143660,transfer_sec=1.708993,cpu_sec=7.534563
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=2293426,time_sec=0.078796,kernel_sec=0.068559,transfer_sec=0.002986
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=2,best_cost=2260289,time_sec=10.000057
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=2,device=gpu,best_cost=2260289,time_sec=9.403324,kernel_sec=0.142789,transfer_sec=1.709123,cpu_sec=7.551412
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=2260289,time_sec=0.073757,kernel_sec=0.063931,transfer_sec=0.002724
+exp=popsize_gpu,version=seq_gpunode,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=3,best_cost=2264118,time_sec=9.874257
+exp=popsize_gpu,version=omp_gpu,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=3,device=gpu,best_cost=2264118,time_sec=9.289765,kernel_sec=0.142704,transfer_sec=1.709311,cpu_sec=7.437750
+exp=popsize_gpu,version=cuda,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=2264118,time_sec=0.077368,kernel_sec=0.067545,transfer_sec=0.002857
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=128,gens=1000,seed=1,best_cost=27340647,time_sec=3.443859
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=128,gens=1000,seed=1,device=gpu,best_cost=27340647,time_sec=3.897923,kernel_sec=0.876941,transfer_sec=0.675051,cpu_sec=2.345931
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=128,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=27340647,time_sec=0.231530,kernel_sec=0.214807,transfer_sec=0.014350
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=128,gens=1000,seed=2,best_cost=27119427,time_sec=3.428807
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=128,gens=1000,seed=2,device=gpu,best_cost=27119427,time_sec=3.874488,kernel_sec=0.871454,transfer_sec=0.674275,cpu_sec=2.328759
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=128,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=27119427,time_sec=0.234681,kernel_sec=0.214508,transfer_sec=0.017165
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=128,gens=1000,seed=3,best_cost=27406426,time_sec=3.411189
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=128,gens=1000,seed=3,device=gpu,best_cost=27406426,time_sec=3.878017,kernel_sec=0.870269,transfer_sec=0.675015,cpu_sec=2.332732
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=128,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=27406426,time_sec=0.220899,kernel_sec=0.201730,transfer_sec=0.016153
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=256,gens=1000,seed=1,best_cost=25963895,time_sec=6.945094
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=256,gens=1000,seed=1,device=gpu,best_cost=25963895,time_sec=7.019178,kernel_sec=0.958701,transfer_sec=1.284063,cpu_sec=4.776414
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=256,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=25963895,time_sec=0.292107,kernel_sec=0.248859,transfer_sec=0.037906
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=256,gens=1000,seed=2,best_cost=25723141,time_sec=7.059336
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=256,gens=1000,seed=2,device=gpu,best_cost=25723141,time_sec=7.012019,kernel_sec=0.960314,transfer_sec=1.267295,cpu_sec=4.784410
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=256,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=25723141,time_sec=0.254333,kernel_sec=0.234156,transfer_sec=0.015559
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=256,gens=1000,seed=3,best_cost=25805837,time_sec=7.036522
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=256,gens=1000,seed=3,device=gpu,best_cost=25805837,time_sec=7.006377,kernel_sec=0.956815,transfer_sec=1.285190,cpu_sec=4.764372
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=256,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=25805837,time_sec=0.278548,kernel_sec=0.235933,transfer_sec=0.037990
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,best_cost=25072238,time_sec=14.676182
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,device=gpu,best_cost=25072238,time_sec=13.349961,kernel_sec=1.078465,transfer_sec=2.498024,cpu_sec=9.773472
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=25072238,time_sec=0.332674,kernel_sec=0.307155,transfer_sec=0.016762
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,best_cost=24852871,time_sec=14.485895
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,device=gpu,best_cost=24852871,time_sec=13.285649,kernel_sec=1.072720,transfer_sec=2.500709,cpu_sec=9.712219
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=24852871,time_sec=0.362814,kernel_sec=0.314829,transfer_sec=0.039245
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,best_cost=25052794,time_sec=14.530757
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,device=gpu,best_cost=25052794,time_sec=13.300245,kernel_sec=1.072650,transfer_sec=2.495074,cpu_sec=9.732522
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=25052794,time_sec=0.345473,kernel_sec=0.318385,transfer_sec=0.017720
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=1,best_cost=24442920,time_sec=32.087612
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=1,device=gpu,best_cost=24442920,time_sec=24.777322,kernel_sec=1.186259,transfer_sec=3.104150,cpu_sec=20.486913
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=24442920,time_sec=0.553675,kernel_sec=0.519902,transfer_sec=0.016941
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=2,best_cost=24476302,time_sec=31.770705
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=2,device=gpu,best_cost=24476302,time_sec=24.673333,kernel_sec=1.184875,transfer_sec=3.099007,cpu_sec=20.389451
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=24476302,time_sec=0.542248,kernel_sec=0.508555,transfer_sec=0.016907
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=3,best_cost=24325168,time_sec=31.898695
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=3,device=gpu,best_cost=24325168,time_sec=24.831352,kernel_sec=1.186348,transfer_sec=3.094174,cpu_sec=20.550831
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=24325168,time_sec=0.559321,kernel_sec=0.523804,transfer_sec=0.018703
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=1,best_cost=24407856,time_sec=67.796703
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=1,device=gpu,best_cost=24407856,time_sec=49.980071,kernel_sec=1.359362,transfer_sec=5.634839,cpu_sec=42.985869
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=1,device=NVIDIA A100-SXM4-80GB,best_cost=24407856,time_sec=0.899236,kernel_sec=0.845088,transfer_sec=0.021042
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=2,best_cost=24242110,time_sec=68.690487
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=2,device=gpu,best_cost=24242110,time_sec=51.074005,kernel_sec=1.360921,transfer_sec=6.578183,cpu_sec=43.134900
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=2,device=NVIDIA A100-SXM4-80GB,best_cost=24242110,time_sec=0.896299,kernel_sec=0.838784,transfer_sec=0.024133
+exp=popsize_gpu,version=seq_gpunode,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=3,best_cost=24235101,time_sec=67.678532
+exp=popsize_gpu,version=omp_gpu,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=3,device=gpu,best_cost=24235101,time_sec=49.633715,kernel_sec=1.359280,transfer_sec=5.414738,cpu_sec=42.859697
+exp=popsize_gpu,version=cuda,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=3,device=NVIDIA A100-SXM4-80GB,best_cost=24235101,time_sec=0.889944,kernel_sec=0.836741,transfer_sec=0.020208
+exp=seq,version=seq,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,best_cost=25072238,time_sec=14.591800
+exp=seq,version=seq,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,best_cost=24852871,time_sec=14.525549
+exp=seq,version=seq,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,best_cost=25052794,time_sec=14.613773
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=25072238,time_sec=14.678702,comm_sec=0.000029
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=24852871,time_sec=14.619720,comm_sec=0.000073
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=25052794,time_sec=14.498407,comm_sec=0.000029
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=25072238,time_sec=8.182262,comm_sec=0.000062
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=24852871,time_sec=8.083112,comm_sec=0.000034
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=1,threads=2,mig_interval=50,migrants=2,best_cost=25052794,time_sec=8.205989,comm_sec=0.000032
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=25072238,time_sec=5.847062,comm_sec=0.000055
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=24852871,time_sec=5.107589,comm_sec=0.000066
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=1,threads=4,mig_interval=50,migrants=2,best_cost=25052794,time_sec=5.941784,comm_sec=0.000040
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=25642126,time_sec=7.217419,comm_sec=0.040651
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=25581145,time_sec=7.192186,comm_sec=0.100707
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=25887637,time_sec=7.376032,comm_sec=0.116204
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=25642126,time_sec=4.618742,comm_sec=0.450159
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=25581145,time_sec=5.335111,comm_sec=1.167569
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=2,threads=2,mig_interval=50,migrants=2,best_cost=25887637,time_sec=5.332768,comm_sec=1.314433
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=25642126,time_sec=2.600887,comm_sec=0.028108
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=25581145,time_sec=2.901469,comm_sec=0.082482
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=2,threads=4,mig_interval=50,migrants=2,best_cost=25887637,time_sec=2.696391,comm_sec=0.073307
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=26955330,time_sec=3.530448,comm_sec=0.057720
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=26885671,time_sec=3.545427,comm_sec=0.066235
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=26935873,time_sec=3.570220,comm_sec=0.095638
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=26955330,time_sec=2.596936,comm_sec=0.653682
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=26885671,time_sec=2.351342,comm_sec=0.330180
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=4,threads=2,mig_interval=50,migrants=2,best_cost=26935873,time_sec=2.053053,comm_sec=0.038588
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=26955330,time_sec=1.395035,comm_sec=0.083930
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=26885671,time_sec=1.683770,comm_sec=0.422908
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=4,threads=4,mig_interval=50,migrants=2,best_cost=26935873,time_sec=1.339489,comm_sec=0.251200
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=28783470,time_sec=1.792928,comm_sec=0.088887
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=28628013,time_sec=1.756630,comm_sec=0.059490
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=28817955,time_sec=1.761827,comm_sec=0.040421
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=28783470,time_sec=1.617674,comm_sec=0.660215
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=28628013,time_sec=1.301095,comm_sec=0.341566
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=8,threads=2,mig_interval=50,migrants=2,best_cost=28817955,time_sec=1.517918,comm_sec=0.506232
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=28783470,time_sec=0.723964,comm_sec=0.086930
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=28628013,time_sec=0.700885,comm_sec=0.149649
+exp=mpi_strong,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=28817955,time_sec=0.719663,comm_sec=0.090176
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=128,gens=1000,seed=1,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=27340647,time_sec=3.463381,comm_sec=0.000043
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=128,gens=1000,seed=2,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=27119427,time_sec=3.456785,comm_sec=0.000053
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=128,gens=1000,seed=3,procs=1,threads=1,mig_interval=50,migrants=2,best_cost=27406426,time_sec=3.470657,comm_sec=0.000027
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=256,gens=1000,seed=1,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=26723203,time_sec=3.537235,comm_sec=0.047549
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=256,gens=1000,seed=2,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=26849481,time_sec=3.513661,comm_sec=0.028643
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=256,gens=1000,seed=3,procs=2,threads=1,mig_interval=50,migrants=2,best_cost=27024751,time_sec=3.525593,comm_sec=0.036377
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=26955330,time_sec=3.543154,comm_sec=0.056115
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=26885671,time_sec=3.538289,comm_sec=0.074994
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=4,threads=1,mig_interval=50,migrants=2,best_cost=26935873,time_sec=3.604629,comm_sec=0.118899
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=1,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=26844827,time_sec=3.599532,comm_sec=0.124414
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=2,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=26869641,time_sec=3.663647,comm_sec=0.175997
+exp=mpi_weak,version=mpi_omp,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=3,procs=8,threads=1,mig_interval=50,migrants=2,best_cost=27048824,time_sec=3.645626,comm_sec=0.173024
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=128,gens=1000,seed=1,best_cost=8064,time_sec=0.033684
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=128,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=8078,time_sec=0.023147,comm_sec=0.008761
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=128,gens=1000,seed=2,best_cost=8231,time_sec=0.033533
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=128,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=8081,time_sec=0.030181,comm_sec=0.015935
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=128,gens=1000,seed=3,best_cost=8474,time_sec=0.033258
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=128,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=8233,time_sec=0.014980,comm_sec=0.005704
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=256,gens=1000,seed=1,best_cost=8144,time_sec=0.067985
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=256,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7542,time_sec=0.025754,comm_sec=0.010467
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=256,gens=1000,seed=2,best_cost=7972,time_sec=0.067703
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=256,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7618,time_sec=0.038062,comm_sec=0.020164
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=256,gens=1000,seed=3,best_cost=8066,time_sec=0.068150
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=256,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=8231,time_sec=0.023017,comm_sec=0.009852
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,best_cost=8111,time_sec=0.136621
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7775,time_sec=0.036400,comm_sec=0.013437
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,best_cost=8363,time_sec=0.137202
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7715,time_sec=0.039643,comm_sec=0.015935
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,best_cost=7934,time_sec=0.136361
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=512,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=8021,time_sec=0.036487,comm_sec=0.021600
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=1024,gens=1000,seed=1,best_cost=8461,time_sec=0.275557
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=1024,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7741,time_sec=0.041530,comm_sec=0.013945
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=1024,gens=1000,seed=2,best_cost=8202,time_sec=0.279116
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=1024,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7798,time_sec=0.054506,comm_sec=0.031790
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=1024,gens=1000,seed=3,best_cost=8044,time_sec=0.280081
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=1024,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=8029,time_sec=0.045454,comm_sec=0.024532
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=2048,gens=1000,seed=1,best_cost=7940,time_sec=0.562661
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=2048,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7596,time_sec=0.073494,comm_sec=0.020250
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=2048,gens=1000,seed=2,best_cost=8288,time_sec=0.557718
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=2048,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7542,time_sec=0.063557,comm_sec=0.032267
+exp=popsize_cpu,version=seq,instance=berlin52,cities=52,pop=2048,gens=1000,seed=3,best_cost=7543,time_sec=0.565730
+exp=popsize_cpu,version=mpi_omp,instance=berlin52,cities=52,pop=2048,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=7734,time_sec=0.084241,comm_sec=0.048938
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=128,gens=1000,seed=1,best_cost=2297181,time_sec=0.544131
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=128,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=3324375,time_sec=0.082262,comm_sec=0.028921
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=128,gens=1000,seed=2,best_cost=2257805,time_sec=0.541328
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=128,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=3353058,time_sec=0.083609,comm_sec=0.016760
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=128,gens=1000,seed=3,best_cost=2336671,time_sec=0.542626
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=128,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=3358673,time_sec=0.079552,comm_sec=0.026311
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=256,gens=1000,seed=1,best_cost=2142718,time_sec=1.107661
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=256,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2699210,time_sec=0.110323,comm_sec=0.020507
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=256,gens=1000,seed=2,best_cost=2206599,time_sec=1.111291
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=256,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2709206,time_sec=0.096810,comm_sec=0.037031
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=256,gens=1000,seed=3,best_cost=2185690,time_sec=1.113091
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=256,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2773435,time_sec=0.100801,comm_sec=0.041835
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,best_cost=2160707,time_sec=2.307863
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2395183,time_sec=0.159292,comm_sec=0.055036
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,best_cost=2179946,time_sec=2.314026
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2380309,time_sec=0.170142,comm_sec=0.036187
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,best_cost=2227668,time_sec=2.305571
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=512,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2408513,time_sec=0.161974,comm_sec=0.031767
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=1,best_cost=2259973,time_sec=4.694644
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2183835,time_sec=0.270632,comm_sec=0.038061
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=2,best_cost=2146510,time_sec=4.752702
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2217193,time_sec=0.288538,comm_sec=0.066544
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=3,best_cost=2218315,time_sec=4.733145
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=1024,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2187927,time_sec=0.256189,comm_sec=0.023662
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=1,best_cost=2293426,time_sec=10.018890
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2085374,time_sec=0.504012,comm_sec=0.147408
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=2,best_cost=2260289,time_sec=10.011235
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2082330,time_sec=0.479648,comm_sec=0.121076
+exp=popsize_cpu,version=seq,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=3,best_cost=2264118,time_sec=9.892122
+exp=popsize_cpu,version=mpi_omp,instance=pr1002,cities=1002,pop=2048,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=2130845,time_sec=0.595711,comm_sec=0.134834
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=128,gens=1000,seed=1,best_cost=27340647,time_sec=3.490995
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=128,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=34107237,time_sec=0.224322,comm_sec=0.045506
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=128,gens=1000,seed=2,best_cost=27119427,time_sec=3.467886
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=128,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=34154274,time_sec=0.219545,comm_sec=0.026496
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=128,gens=1000,seed=3,best_cost=27406426,time_sec=3.422156
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=128,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=34392617,time_sec=0.197823,comm_sec=0.042084
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=256,gens=1000,seed=1,best_cost=25963895,time_sec=7.008761
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=256,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=31105617,time_sec=0.384595,comm_sec=0.066867
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=256,gens=1000,seed=2,best_cost=25723141,time_sec=7.081088
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=256,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=31259696,time_sec=0.411026,comm_sec=0.101128
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=256,gens=1000,seed=3,best_cost=25805837,time_sec=7.114189
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=256,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=31251775,time_sec=0.368277,comm_sec=0.068478
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,best_cost=25072238,time_sec=14.677940
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=28783470,time_sec=0.927759,comm_sec=0.272317
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,best_cost=24852871,time_sec=14.585532
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=28628013,time_sec=0.746674,comm_sec=0.085584
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,best_cost=25052794,time_sec=14.586867
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=512,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=28817955,time_sec=0.746841,comm_sec=0.156831
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=1,best_cost=24442920,time_sec=31.853806
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=26844827,time_sec=1.342828,comm_sec=0.267308
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=2,best_cost=24476302,time_sec=31.562596
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=26869641,time_sec=1.277212,comm_sec=0.164540
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=3,best_cost=24325168,time_sec=31.896515
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=1024,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=27048824,time_sec=1.412566,comm_sec=0.308326
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=1,best_cost=24407856,time_sec=68.260813
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=1,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=25450442,time_sec=2.630689,comm_sec=0.373577
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=2,best_cost=24242110,time_sec=68.033495
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=2,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=25598833,time_sec=2.892624,comm_sec=0.646366
+exp=popsize_cpu,version=seq,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=3,best_cost=24235101,time_sec=67.317124
+exp=popsize_cpu,version=mpi_omp,instance=rl5915,cities=5915,pop=2048,gens=1000,seed=3,procs=8,threads=4,mig_interval=50,migrants=2,best_cost=25487247,time_sec=2.853510,comm_sec=0.335007
