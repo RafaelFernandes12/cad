@@ -115,7 +115,7 @@ Cada configuração deve ser executada várias vezes, e os resultados consolidad
 - [X] Leitor de instâncias TSPLIB
 - [X] Cálculo de distâncias e operadores do GA
 - [X] Versão sequencial
-- [ ] Versão MPI + OpenMP
-- [ ] Versão OpenMP em GPU
-- [ ] Versão CUDA
-- [ ] Experimentos e análise de resultados
+- [X] Versão MPI + OpenMP
+- [X] Versão OpenMP em GPU
+- [X] Versão CUDA
+- [X] Experimentos e análise de resultados
